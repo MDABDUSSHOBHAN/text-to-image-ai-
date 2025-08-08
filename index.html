@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Generator|abdus_shobhan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css"/>
+    <!-- link icon -->
+    
+
+</head>
+<body class="dark-theme">
+ <header>
+    <div>
+      <h1>AI Image Generator</h1>
+    </div>
+    <button class="theme-toggle">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </header>
+
+  <div class="main-content">
+    <form class="prompt-form">
+      <!-- Prompt Container -->
+      <div class="prompt-container">
+        <textarea
+          class="prompt-input"
+          placeholder="Describe your imagination in detail..."
+
+          required
+          autofocus
+        ></textarea>
+        <button type="button" class="prompt-btn">
+        <i class="fa-solid fa-dice"></i>
+        </button>
+      </div>
+
+      <!-- Prompt Actions -->
+      <!-- Prompt Actions (Drop-downs + Button) -->
+<div class="prompt-actions">
+  <!-- Model Select -->
+  <div class="select-wrapper">
+    <select class="custom-select"  id="model-select"required>
+    <!-- ✅ Confirmed or widely reported as free on Hugging Face Inference API -->
+ <option value="">Select style</option>
+    <option value="realistic">Realistic</option>
+    <option value="cartoon">Cartoon</option>
+    <option value="abstract">Abstract</option>
+
+    </select>
+  </div>
+
+  <!-- Image Count Select -->
+  <div class="select-wrapper">
+    <select class="custom-select" id="count-select" required>
+      <option value="" disabled selected>Image Count</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+    </select>
+  </div>
+
+  <!-- Aspect Ratio Select -->
+  <div class="select-wrapper">
+    <select class="custom-select" id="ratio-select" required>
+      <option value="" disabled selected>Aspect Ratio</option>
+      <option value="1:1">1:1</option>
+      <option value="4:3">4:3</option>
+      <option value="16:9">16:9</option>
+    </select>
+  </div>
+
+  <!-- Submit Button -->
+  <button type="submit" class="generate-btn">
+    <i class="fa-solid fa-wand-sparkles"></i>
+    Generate
+  </button>
+</div>
+
+<!-- ✅ Gallery Grid goes outside, below the actions -->
+<div class="gallery-grid">
+
+  <!-- loading -->
+  <!-- <div class="img-card loading">
+    <div class="status-containter">
+      <div class="spinner"></div>
+      <p class="status-text">Generating...</p>
+    </div>
+  </div>
+    
+  <div class="img-card">
+    <img src="./test.png" class="result-img" />
+    <div class="img-overlay">
+      <button class="img-download-btn">
+        <i class="fa-solid fa-download"></i>
+      </button>
+    </div>
+  </div> -->
+  <!-- <div class="img-card">
+    <img src="./test.png" class="result-img" />
+    <div class="img-overlay">
+      <button class="img-download-btn">
+        <i class="fa-solid fa-download"></i>
+      </button>
+    </div>
+  </div> -->
+  <!-- <div class="img-card">
+    <img src="./test.png" class="result-img" />
+    <div class="img-overlay">
+      <button class="img-download-btn">
+        <i class="fa-solid fa-download"></i>
+      </button>
+    </div>
+  </div>
+  <div class="img-card">
+    <img src="./test.png" class="result-img" />
+    <div class="img-overlay">
+      <button class="img-download-btn">
+        <i class="fa-solid fa-download"></i>
+      </button>
+    </div>
+  </div> -->
+</div>
+
+    </form>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
