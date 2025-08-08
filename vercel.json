@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "env": {
+    "VYRO_API_KEY": "vk-ZZIaG6rIaI5D3MOgOqe9qltqHfqKYyYZEdjsqmmK0Nqst"
+  }
+}
